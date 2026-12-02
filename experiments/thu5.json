@@ -1,0 +1,20 @@
+{
+  "note": "Từ thu4, thêm augmentation nâng cao mosaic=0.8 để tăng khả năng phát hiện vật thể nhỏ và bị che khuất.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.3,
+    "mosaic": 0.8
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

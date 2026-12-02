@@ -1,0 +1,24 @@
+{
+  "note": "Từ nền thu4, thêm augmentation nâng cao offline dán car và person cỡ nhỏ lên bản sao ảnh thật (apply_to=real) để tăng mẫu nền thật và vật thể nhỏ.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.3
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_car": 2,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
